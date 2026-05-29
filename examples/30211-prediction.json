@@ -1,0 +1,15 @@
+{
+  "kind": 30211,
+  "pubkey": "<user_pubkey_hex>",
+  "created_at": 1747180800,
+  "content": "{\"home_score\":2,\"away_score\":1,\"notes\":\"Mbappé wird Top-Scorer\"}",
+  "tags": [
+    ["d",          "ger_fra_1812135600"],
+    ["e",          "f7e1a2c8-4d9b-4c1a-9f2e-0a5b6c7d8e9f"],
+    ["match",      "ger_fra_1812135600"],
+    ["sport_type", "football"],
+    ["outcome",    "home_win"]
+  ],
+  "id":  "<event_id_after_serialize>",
+  "sig": "<schnorr_signature>"
+}

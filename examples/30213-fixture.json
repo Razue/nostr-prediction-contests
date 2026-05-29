@@ -1,0 +1,16 @@
+{
+  "kind": 30213,
+  "pubkey": "<oracle_pubkey_hex>",
+  "created_at": 1747094400,
+  "content": "{\"home\":\"GER\",\"away\":\"FRA\",\"venue\":\"Allianz Arena\",\"group\":\"A\"}",
+  "tags": [
+    ["d",            "ger_fra_1812135600"],
+    ["competition",  "wm2026"],
+    ["stage",        "GROUP_STAGE"],
+    ["starts",       "1812135600"],
+    ["sport_type",   "football"],
+    ["t",            "kickstr"]
+  ],
+  "id":  "<event_id_after_serialize>",
+  "sig": "<schnorr_signature>"
+}

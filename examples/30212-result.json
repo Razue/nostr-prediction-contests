@@ -1,0 +1,16 @@
+{
+  "kind": 30212,
+  "pubkey": "<oracle_pubkey_hex>",
+  "created_at": 1812143400,
+  "content": "{\"home_score\":2,\"away_score\":1,\"half_time\":{\"home\":1,\"away\":0},\"duration\":\"REGULAR\",\"winner\":\"HOME\"}",
+  "tags": [
+    ["d",          "ger_fra_1812135600"],
+    ["e",          "f7e1a2c8-4d9b-4c1a-9f2e-0a5b6c7d8e9f"],
+    ["match",      "ger_fra_1812135600"],
+    ["sport_type", "football"],
+    ["status",     "finished"],
+    ["source",     "football-data.org"]
+  ],
+  "id":  "<event_id_after_serialize>",
+  "sig": "<schnorr_signature>"
+}

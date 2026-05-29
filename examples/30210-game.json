@@ -1,0 +1,23 @@
+{
+  "kind": 30210,
+  "pubkey": "<creator_pubkey_hex>",
+  "created_at": 1747094400,
+  "content": "{\"name\":\"WM 2026 Tippspiel\",\"description\":\"Public pool for FIFA World Cup 2026 — Mexico/USA/Canada.\",\"prize_distribution\":{\"first\":50,\"second\":30,\"third\":10,\"platform_fee\":10},\"rules\":{\"exact_score\":3,\"correct_goal_difference\":2,\"correct_tendency\":1,\"penalty_bonus\":1},\"logo_url\":\"https://kickstr.einundzwanzig.dev/images/wm2026.png\"}",
+  "tags": [
+    ["d",                  "f7e1a2c8-4d9b-4c1a-9f2e-0a5b6c7d8e9f"],
+    ["sport_type",         "football"],
+    ["tournament",         "wm2026"],
+    ["match_format",       "groups+knockout"],
+    ["entry_fee",          "0"],
+    ["entry_fee_currency", "sat"],
+    ["max_players",        "10000"],
+    ["start_date",         "1749672000"],
+    ["end_date",           "1752868800"],
+    ["cashu_mint",         "https://mint.minibits.cash/Bitcoin"],
+    ["status",             "open"],
+    ["t",                  "kickstr"],
+    ["t",                  "wm2026"]
+  ],
+  "id":  "<event_id_after_serialize>",
+  "sig": "<schnorr_signature>"
+}
